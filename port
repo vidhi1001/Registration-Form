@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      background-color: #fdd;
+      font-family: Arial, sans-serif;
+    }
+    form {
+      background-color: #ffe6e6;
+      padding: 30px;
+      width: 400px;
+      margin: auto;
+      border: 2px solid #ff9999;
+      border-radius: 10px;
+    }
+    h2 {
+      text-align: center;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 6px;
+      margin: 5px 0 15px 0;
+      box-sizing: border-box;
+    }
+    label {
+      font-weight: bold;
+    }
+    .inline-input {
+      display: inline-block;
+      width: 48%;
+    }
+    .gender-dept {
+      margin-bottom: 15px;
+    }
+    .gender-dept input {
+      width: auto;
+    }
+    .register-btn {
+      background-color: #ff6666;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Student Registration Form</h2>
+
+    <label>Roll no. :</label>
+    <input type="text" name="rollno">
+
+    <label>Student name :</label><br>
+    <input class="inline-input" type="text" placeholder="First Name" name="fname">
+    <input class="inline-input" type="text" placeholder="Last Name" name="lname">
+
+    <label>Father's name :</label>
+    <input type="text" name="fathername">
+
+    <label>Date of birth :</label><br>
+    <input class="inline-input" type="text" placeholder="Day">
+    <input class="inline-input" type="text" placeholder="Month">
+    <input type="text" placeholder="Year"> (DD-MM-YYYY)
+
+    <label>Mobile no. :</label><br>
+    <input class="inline-input" type="text" value="+91" disabled>
+    <input class="inline-input" type="text" name="mobile">
+
+    <label>Email id :</label>
+    <input type="email" name="email">
+
+    <label>Password :</label>
+    <input type="password" name="password">
+
+    <div class="gender-dept">
+      <label>Gender :</label><br>
+      <input type="radio" name="gender"> Male
+      <input type="radio" name="gender"> Female
+    </div>
+
+    <div class="gender-dept">
+      <label>Department :</label><br>
+      <input type="checkbox" name="dept"> CSE
+      <input type="checkbox" name="dept"> IT
+      <input type="checkbox" name="dept"> ECE
+      <input type="checkbox" name="dept"> Civil
+      <input type="checkbox" name="dept"> Mech
+    </div>
+
+    <label>Course :</label>
+    <select name="course">
+      <option>Select Current Course's</option>
+      <option>BCA</option>
+      <option>MCA</option>
+      <option>B.Tech</option>
+      <option>M.Tech</option>
+    </select>
+
+    <label>Student photo :</label>
+    <input type="file" name="photo">
+
+    <label>City :</label>
+    <input type="text" name="city">
+
+    <label>Address :</label>
+    <textarea name="address" rows="3"></textarea>
+
+    <button class="register-btn" type="submit">Register</button>
+  </form>
+</body>
+</html>
+
+
